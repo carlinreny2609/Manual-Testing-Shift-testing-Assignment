@@ -1,0 +1,53 @@
+Explain Continuous Testing?
+
+Continuous Testing means checking the software while it’s being built.This approach, integral to DevOps and Agile
+methodologies, involves running automated tests with every code change to find and fix bugs early,
+improving software quality and speeding up delivery. 
+
+Instead of waiting until the end, tests run automatically whenever developers make changes.
+
+This helps find problems early, fix them quickly, and release better software faster.
+
+
+Automation: 
+===========
+Computers run the tests automatically to give fast results, no waiting.
+
+SDLC Integration:
+========================
+ Testing happens at every step of development, not just at the end.
+
+Rapid Feedback:
+================
+ Developers know right away if something broke.
+
+Risk Mitigation:
+==============
+ Problems are caught before they reach users.
+
+Teamwork:
+===========
+ Developers, testers, and operations all share responsibility for quality.
+
+Types of continuous tests
+=========================
+
+Unit tests: Test individual, stand-alone units of code to find bugs at the lowest level.
+
+Integration tests: Test the interaction between different components of the application.
+
+Regression tests: Ensure that new code changes have not introduced new bugs into existing functionality. 
+
+Benefits 
+========
+Faster delivery: Bugs are fixed early, so software can be released sooner.
+
+Better quality: Fewer bugs reach the users.
+
+Cheaper: Fixing problems early costs less than fixing them later.
+
+Efficiency: Teams spend less time on boring manual tests and more on important work.
+
+
+
+ 

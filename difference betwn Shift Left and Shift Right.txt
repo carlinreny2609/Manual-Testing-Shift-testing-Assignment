@@ -1,0 +1,20 @@
+Difference between Shift-Left and Shift Right Testing 
+
+ Shift Left Testing
+- Early stages: planning, designing, coding.
+- Test as soon as possible to catch bugs before the product is finished.
+- Prevent problems early, save time and cost.
+- Running unit tests while developers are still writing code.
+
+
+Shift Right Testing
+- They are used in Later stages: after deployment, in production.
+- Test the software while real users are using it.
+- It Improves user experience, monitor performance, and catch issues that only appear in real-world use.
+- Using monitoring tools to see if the app crashes under heavy traffic.
+
+
+- Shift Left = They are used to Prevent problems early.
+- Shift Right = They are used to Learn from real-world use.
+-  test early and keep monitoring after release for best results.
+
